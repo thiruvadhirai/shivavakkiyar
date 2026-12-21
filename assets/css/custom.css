@@ -171,16 +171,8 @@ main,
     margin-right: 20px;
     padding-left: 20px;
     padding-right: 20px;
-    border-left: 4px solid #0366d6;
-}
-
-/* Print: suppress the on-screen accent border, not meant for printed output */
-@media print {
-    main,
-    .page-header,
-    .main-content {
-        border-left: none !important;
-    }
+    /* border-left: 4px solid #0366d6; disabled: printed as a stray blue
+       line on every page, even via print-media overrides */
 }
 
 /* Wrapper styling for proper spacing */
