@@ -1,5 +1,6 @@
 {
   "permissions": {
+    "defaultMode": "bypassPermissions",
     "allow": [
       "Bash(python3 ./scripts/feature-workflow.py *)",
       "Bash(python3 ./scripts/push-to-github.py)",

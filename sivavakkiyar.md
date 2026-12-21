@@ -13,6 +13,7 @@ custom_heading: "சிவவாக்கியம் - Sivavakkiyam"
 
 | Tamil | Transliteration |
 |-------|----------------|
+| ஓடிஓடி ஓடிஓடி உட்கலந்த சோதியை<br>நாடிநாடி நாடிநாடி நாட்களும் கழிந்துபோய்<br>வாடிவாடி வாடிவாடி மாண்டுபோன மாந்தர்கள்<br>கோடிகோடி கோடிகோடி எண்ணிறந்த கோடியே.  3 | <span class="translit-l10b">Ōṭiōṭi ōṭiōṭi uṭkalanta cōtiyai<br>Nāṭināṭi nāṭināṭi nāṭkaḷum kaḻintupōy<br>Vāṭivāṭi vāṭivāṭi māṇṭupōṉa māntarkaḷ<br>Kōṭikōṭi kōṭikōṭi eṇṇiṟanta kōṭiyē.  3</span> |
 | **காப்பு** | **Kāppu** |
 | அரியதோர் நமச்சிவாயம் ஆதியந்தம் ஆனதும்<br>ஆறிரண்டு நூறுதேவர் அன்றுரைத்த மந்திரம்<br>சுரியதோர் எழுத்தைஉன்னிச் சொல்லுவேன் சிவவாக்கியம்<br>தோஷதோஷ பாவமாயை தூரதூர ஓடவே.  0 | <span class="translit-l10b">Ariyatōr namaccivāyam ātiyantam āṉatum<br>Āṟiraṇṭu nūṟutēvar aṉṟuraitta mantiram<br>Curiyatōr eḻuttaiuṉṉic colluvēṉ civavākkiyam<br>Tōṣatōṣa pāvamāyai tūratūra ōṭavē.  0</span> |
 | கரியதோர் முகத்தையொத்த கற்பகத்தைக் கைதொழக்<br>கலைகள்நூல்கள் ஞானமும் கருத்தில் வந்துதிக்கவே<br>பெரியபேர்கள் சிறியபேர்கள் கற்றுணர்ந்த பேரெலாம்<br>பேயனாகி ஓதிடும் பிழைபொறுக்க வேண்டுமே.  1 | <span class="translit-l10b">Kariyatōr mukattaiyotta kaṟpakattaik kaitoḻak<br>Kalaikaḷnūlkaḷ ñāṉamum karuttil vantutikkavē<br>Periyapērkaḷ ciṟiyapērkaḷ kaṟṟuṇarnta pērelām<br>Pēyaṉāki ōtiṭum piḻaipoṟukka vēṇṭumē.  1</span> |

@@ -191,6 +191,20 @@
         transition: none;
       }
     }
+
+    /* Print: hide site navigation chrome, print only the page content */
+    @media print {
+      .skip-to-main,
+      header,
+      .nav-sidebar,
+      .nav-overlay {
+        display: none !important;
+      }
+
+      main {
+        margin-top: 0;
+      }
+    }
   </style>
 </head>
 

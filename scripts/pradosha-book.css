@@ -1,0 +1,156 @@
+/* Print stylesheet for the Pradosha Kala pooja PDF book.
+   Font @font-face rules are injected by scripts/render-pradosha-pdf.mjs. */
+
+@page { size: A4; margin: 18mm 16mm 20mm 16mm; }
+
+html { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+
+body {
+  margin: 0;
+  font-family: 'NotoSans', 'NotoSansTamil', 'NotoSansDevanagari', 'NotoEmoji', sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.6;
+  color: #24292e;
+}
+
+h1, h2, h3, h4 {
+  color: #14603a;
+  font-weight: 700;
+  line-height: 1.35;
+  font-family: 'NotoSans', 'NotoSansTamil', 'NotoSansDevanagari', 'NotoEmoji', sans-serif;
+}
+h1 { font-size: 18pt; margin: 0 0 0.6em; }
+h2 { font-size: 13.5pt; margin: 1.4em 0 0.5em; }
+h3 { font-size: 11.5pt; margin: 1.1em 0 0.4em; }
+h4 { font-size: 10.5pt; margin: 1em 0 0.35em; }
+h2, h3, h4 { break-after: avoid; page-break-after: avoid; }
+
+p { margin: 0 0 0.7em; orphans: 2; widows: 2; }
+hr { border: 0; border-top: 1px solid #dfe3e6; margin: 1.1em 0; }
+a { color: #14603a; text-decoration: none; }
+strong { color: #1b1f23; }
+
+ul, ol { margin: 0 0 0.8em; padding-left: 1.4em; }
+li { margin-bottom: 0.25em; }
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 0 1em;
+  font-size: 9.8pt;
+  table-layout: fixed;
+}
+th, td {
+  border: 1px solid #d8dee2;
+  padding: 5px 8px;
+  vertical-align: top;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+th { background: #eef4f0; font-weight: 700; color: #14603a; }
+tr { break-inside: avoid; page-break-inside: avoid; }
+thead { display: table-header-group; }
+
+blockquote {
+  margin: 0 0 1em;
+  padding: 0 0 0 0.9em;
+  border-left: 3px solid #c9dbd0;
+  color: #55665c;
+}
+
+code { font-family: 'DejaVu Sans Mono', monospace; font-size: 9.5pt; background: #f3f6fa; padding: 1px 3px; }
+pre { background: #f3f6fa; padding: 8px; white-space: pre-wrap; overflow: hidden; }
+
+img { max-width: 100%; }
+
+/* Sankalpam colour legend, carried over from the site so the amber/blue/green
+   guidance still reads correctly on paper. */
+.sk-dyn { color: #0b5fa5; font-weight: 600; }
+.sk-loc { color: #a05a00; font-weight: 600; }
+.sk-you { color: #1a7f37; font-weight: 600; }
+.sk-legend {
+  border: 1px solid #dfe3e6;
+  background: #fafbfc;
+  padding: 10px 12px;
+  margin: 0 0 1em;
+  font-size: 9.5pt;
+  break-inside: avoid;
+}
+
+/* Interactive controls carry no meaning on paper; the values they produced do. */
+button, input, select, textarea, label,
+.sk-picker-row, .panchanga-btn,
+#panchanga-location-input-state, #panchanga-expand-location-btn,
+.panchanga-cached-locations { display: none !important; }
+
+.sk-picker { border: 1px solid #dfe3e6; background: #fafbfc; padding: 8px 12px; margin: 0 0 1em; font-size: 9.5pt; }
+.sk-fixed-loc { margin: 0; }
+
+.print-note {
+  border: 1px dashed #9fbfae;
+  background: #f4f9f6;
+  padding: 9px 12px;
+  margin: 0 0 1em;
+  font-size: 9.5pt;
+  font-style: italic;
+  color: #3d5a4b;
+  break-inside: avoid;
+}
+
+/* Widget panels keep their computed values but lose the app chrome. */
+.panchanga-container {
+  border: 1px solid #dfe3e6;
+  border-radius: 4px;
+  padding: 10px 12px;
+  margin: 0 0 1em;
+  break-inside: avoid;
+}
+.panchanga-header { border-bottom: 1px solid #dfe3e6; margin-bottom: 8px; padding-bottom: 6px; }
+
+/* --- Cover --- */
+.cover {
+  height: 242mm;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  break-after: page;
+  page-break-after: always;
+}
+.cover .om { font-size: 52pt; color: #14603a; margin-bottom: 6mm; line-height: 1; }
+.cover h1 { font-size: 28pt; margin: 0 0 4mm; }
+.cover .sub { font-size: 13pt; color: #4a5c53; margin-bottom: 2mm; }
+.cover .meta { margin-top: 16mm; font-size: 9.5pt; color: #778; line-height: 1.9; }
+
+/* --- Table of contents --- */
+.toc { break-after: page; page-break-after: always; }
+.toc h1 { border-bottom: 2px solid #14603a; padding-bottom: 4px; }
+.toc ol { list-style: none; padding: 0; margin: 1em 0 0; counter-reset: toc; }
+.toc li { counter-increment: toc; margin-bottom: 0.4em; font-size: 10.5pt; }
+.toc li a::before {
+  content: counter(toc) ".";
+  display: inline-block;
+  width: 2.2em;
+  color: #7a8b82;
+}
+
+/* --- Sections --- */
+.section { break-before: page; page-break-before: always; }
+.section-title {
+  border-bottom: 2px solid #14603a;
+  padding-bottom: 5px;
+  margin-bottom: 0.9em;
+}
+.section-title h1 { margin: 0; }
+.section-num {
+  display: block;
+  font-size: 8.5pt;
+  color: #7a8b82;
+  font-weight: 400;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 2px;
+}
+/* The page's own <h1> duplicates the section heading we add. */
+.section > h1:first-of-type { display: none; }
