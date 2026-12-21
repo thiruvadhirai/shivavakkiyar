@@ -174,6 +174,15 @@ main,
     border-left: 4px solid #0366d6;
 }
 
+/* Print: suppress the on-screen accent border, not meant for printed output */
+@media print {
+    main,
+    .page-header,
+    .main-content {
+        border-left: none !important;
+    }
+}
+
 /* Wrapper styling for proper spacing */
 .wrapper {
     padding: 20px 30px;
