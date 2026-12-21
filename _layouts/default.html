@@ -192,13 +192,19 @@
       }
     }
 
-    /* Print: hide site navigation chrome, print only the page content */
+    /* Print: hide site navigation chrome, print only the page content.
+       position is also reset (not just display) because fixed-position
+       elements can repaint on every printed page via some OS print
+       drivers (e.g. Windows "Microsoft Print to PDF"), even when
+       display:none is set, in a way Chrome's own built-in PDF export
+       does not exhibit. */
     @media print {
       .skip-to-main,
       header,
       .nav-sidebar,
       .nav-overlay {
         display: none !important;
+        position: static !important;
       }
 
       main {
