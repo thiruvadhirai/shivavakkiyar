@@ -205,3 +205,19 @@ main {
     break-inside: avoid;
     page-break-inside: avoid;
 }
+
+/* Each pottri group is its own <table> (so print can break between groups);
+   force identical column widths and real table display across all of them
+   so the Tamil/Transliteration columns line up from one group to the next
+   instead of each group auto-sizing its columns independently. */
+.pottri-print-group table {
+    display: table;
+    table-layout: fixed;
+    width: 100%;
+}
+
+.pottri-print-group table th,
+.pottri-print-group table td {
+    width: 50%;
+    overflow-wrap: break-word;
+}
