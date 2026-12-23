@@ -29,6 +29,7 @@ exclude:
   - .claude/
   - .remember/
   - scripts/
+  - devscripts/
   - requirements.txt
   - venv/
   - .venv/
