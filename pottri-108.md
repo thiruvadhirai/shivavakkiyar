@@ -1,7 +1,7 @@
 ---
 layout: default
-custom_heading: "சிவனே போற்றி"
-title: "Sivanae Pottri"
+custom_heading: "108 சிவனே போற்றி"
+title: "108 Sivanae Pottri "
 ---
 
 <div class="pottri-table" markdown="1">
