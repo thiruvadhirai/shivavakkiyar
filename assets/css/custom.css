@@ -200,24 +200,47 @@ main {
     padding: 20px;
 }
 
-/* Keep each printed pottri group (10 rows) together on one page */
-.pottri-print-group {
+/* pottri.md: single continuous table (same markdown table + span method as
+   sivavakkiyar.md/sivapuranam.md, one header, no per-group duplication).
+   Never split a row across a print page, and start a fresh printed page at
+   the start of every group of 10 rows, with a visual gap only at those
+   group boundaries (not between every ordinary row). */
+.pottri-table table tr {
     break-inside: avoid;
     page-break-inside: avoid;
 }
 
-/* Each pottri group is its own <table> (so print can break between groups);
-   force identical column widths and real table display across all of them
-   so the Tamil/Transliteration columns line up from one group to the next
-   instead of each group auto-sizing its columns independently. */
-.pottri-print-group table {
-    display: table;
-    table-layout: fixed;
-    width: 100%;
+/* cayman-theme.css's ".main-content table th/td" rule has higher specificity
+   than custom.css's plain "table th/td" rule and its border color (#e9ebec)
+   is nearly invisible, so ordinary rows here looked borderless. Override it
+   with matching specificity, scoped to this page only. */
+.pottri-table table th,
+.pottri-table table td {
+    border: 1px solid #999;
 }
 
-.pottri-print-group table th,
-.pottri-print-group table td {
-    width: 50%;
-    overflow-wrap: break-word;
+.pottri-table table tbody tr:nth-of-type(10n+1):not(:first-of-type) {
+    break-before: page;
+    page-break-before: always;
+}
+
+.pottri-table table tbody tr:nth-of-type(10n+1):not(:first-of-type) td,
+.pottri-table table tbody tr:nth-of-type(10n+1):not(:first-of-type) th {
+    padding-top: 1.2em;
+    border-top: 2px solid #999;
+}
+
+/* Suppress the browser's print header/footer (date, title, URL, page
+   number) for just this page's table: @page margin is where the browser
+   draws that text, so a named page with zero margin removes the room for
+   it without affecting print margins on any other page. */
+@page pottri-print-page {
+    margin: 0;
+}
+
+@media print {
+    .pottri-table {
+        page: pottri-print-page;
+        padding: 1.6cm;
+    }
 }

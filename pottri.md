@@ -1,7 +1,7 @@
 ---
 layout: default
 custom_heading: "சிவனே போற்றி"
-title: "Pottri"
+title: "Sivanae Pottri"
 ---
 
 தென்னாடுடைய சிவனே போற்றி  
@@ -12,7 +12,8 @@ title: "Pottri"
 
 # சிவனே போற்றி
 
-<div class="pottri-print-group" markdown="1">
+
+<div class="pottri-table" markdown="1">
 
 | Tamil | Transliteration |
 |-------|----------------|
@@ -26,13 +27,6 @@ title: "Pottri"
 | 8. அணுவே போற்றி | <span class="translit-l10b">8. Aṇuvē pōṟṟi</span> |
 | 9. அண்டமே ழன்று கடந்தாய் போற்றி | <span class="translit-l10b">9. Aṇṭamē ḻaṉṟu kaṭantāy pōṟṟi</span> |
 | 10. அண்ணாமலை எம் அண்ணா போற்றி | <span class="translit-l10b">10. Aṇṇāmalai em aṇṇā pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 11. அத்தா போற்றி | <span class="translit-l10b">11. Attā pōṟṟi</span> |
 | 12. அத்திக்கு அருளிய அரசே போற்றி | <span class="translit-l10b">12. Attikku aruḷiya aracē pōṟṟi</span> |
 | 13. அன்பாகி நின்றார்க் கணியாய் போற்றி | <span class="translit-l10b">13. Aṉpāki niṉṟārk kaṇiyāy pōṟṟi</span> |
@@ -43,13 +37,6 @@ title: "Pottri"
 | 18. அரியாய் போற்றி | <span class="translit-l10b">18. Ariyāy pōṟṟi</span> |
 | 19. அருகி மிளிர்கின்ற பொன்னே போற்றி | <span class="translit-l10b">19. Aruki miḷirkiṉṟa poṉṉē pōṟṟi</span> |
 | 20. அருமையில் எளிய அழகே போற்றி | <span class="translit-l10b">20. Arumaiyil eḷiya aḻakē pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 21. அருளிட வேண்டும் அம்மான் போற்றி | <span class="translit-l10b">21. Aruḷiṭa vēṇṭum ammāṉ pōṟṟi</span> |
 | 22. அருவமும் உருவமும் ஆனாய் போற்றி | <span class="translit-l10b">22. Aruvamum uruvamum āṉāy pōṟṟi</span> |
 | 23. அரைசே போற்றி | <span class="translit-l10b">23. Araicē pōṟṟi</span> |
@@ -60,13 +47,6 @@ title: "Pottri"
 | 28. அளிதரும் ஆக்கை செய்தோன் போற்றி 120 | <span class="translit-l10b">28. Aḷitarum ākkai ceytōṉ pōṟṟi 120</span> |
 | 29. அளிபவர் உள்ளதது அமுதே போற்றி | <span class="translit-l10b">29. Aḷipavar uḷḷatatu amutē pōṟṟi</span> |
 | 30. அழிவதும் ஆவதும் கடந்தாய் போற்றி | <span class="translit-l10b">30. Aḻivatum āvatum kaṭantāy pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 31. அழிவிலா ஆனந்த வாரி போற்றி | <span class="translit-l10b">31. Aḻivilā ānanta vāri pōṟṟi</span> |
 | 32. ஆ ஆ என்தனக்கு அருளாய் போற்றி | <span class="translit-l10b">32. Ā ā eṉtaṉakku aruḷāy pōṟṟi</span> |
 | 33. ஆடக மதுரை அரசே போற்றி | <span class="translit-l10b">33. Āṭaka maturai aracē pōṟṟi</span> |
@@ -77,13 +57,6 @@ title: "Pottri"
 | 38. ஆரு மிகழப் படாதாய் போற்றி | <span class="translit-l10b">38. Āru mikaḻap paṭātāy pōṟṟi</span> |
 | 39. ஆரூர் அமர்ந்த அரசே போற்றி | <span class="translit-l10b">39. Ārūr amarnta aracē pōṟṟi</span> |
 | 40. ஆறங்கம் நால்வேத மானாய் போற்றி | <span class="translit-l10b">40. Āṟaṅkam nālvēta māṉāy pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 41. ஆறேறு சென்னி முடியாய் போற்றி | <span class="translit-l10b">41. Āṟēṟu ceṉṉi muṭiyāy pōṟṟi</span> |
 | 42. ஆறேறு சென்னிச் சடையாய் போற்றி | <span class="translit-l10b">42. Āṟēṟu ceṉṉic caṭaiyāy pōṟṟi</span> |
 | 43. ஆற்றா இன்பம் அலர்ந்தலை போற்றி | <span class="translit-l10b">43. Āṟṟā iṉpam alarntalai pōṟṟi</span> |
@@ -94,13 +67,6 @@ title: "Pottri"
 | 48. ஆவா அடியேனுக் கெல்லாம் போற்றி | <span class="translit-l10b">48. Āvā aṭiyēṉuk kellām pōṟṟi</span> |
 | 49. இடரைக் களையும் எந்தாய் போற்றி | <span class="translit-l10b">49. Iṭaraik kaḷaiyum entāy pōṟṟi</span> |
 | 50. இடைமருது உறையும் எந்தாய் போற்றி | <span class="translit-l10b">50. Iṭaimarutu uṟaiyum entāy pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 51. இன்று எனக்கு ஆர் அமுது ஆனாய் போற்றி | <span class="translit-l10b">51. Iṉṟu eṉakku ār amutu āṉāy pōṟṟi</span> |
 | 52. இன்றெனக் கெளிவந்து இருந்தனன் போற்றி | <span class="translit-l10b">52. Iṉṟeṉak keḷivantu iruntaṉaṉ pōṟṟi</span> |
 | 53. இமையா துயிரா திருந்தாய் போற்றி | <span class="translit-l10b">53. Imaiyā tuyirā tiruntāy pōṟṟi</span> |
@@ -111,13 +77,6 @@ title: "Pottri"
 | 58. இலங்கு சுடர் எம் ஈசா போற்றி | <span class="translit-l10b">58. Ilaṅku cuṭar em īcā pōṟṟi</span> |
 | 59. ஈங்கோய் மலை எந்தாய் போற்றி | <span class="translit-l10b">59. Īṅkōy malai entāy pōṟṟi</span> |
 | 60. ஈச போற்றி | <span class="translit-l10b">60. Īca pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 61. ஈசன் அடிபோற்றி | <span class="translit-l10b">61. Īcaṉ aṭipōṟṟi</span> |
 | 62. உடலின் வினைக ளறுப்பாய் போற்றி | <span class="translit-l10b">62. Uṭaliṉ viṉaika ḷaṟuppāy pōṟṟi</span> |
 | 63. உடையாய் போற்றி | <span class="translit-l10b">63. Uṭaiyāy pōṟṟi</span> |
@@ -128,13 +87,6 @@ title: "Pottri"
 | 68. உருகி நினைவார்தம் முள்ளாய் போற்றி | <span class="translit-l10b">68. Uruki niṉaivārtam muḷḷāy pōṟṟi</span> |
 | 69. உருவாகி யென்னைப் படைத்தாய் போற்றி | <span class="translit-l10b">69. Uruvāki yeṉṉaip paṭaittāy pōṟṟi</span> |
 | 70. உரைஉணர்வு இறந்த ஒருவ போற்றி | <span class="translit-l10b">70. Uraiuṇarvu iṟanta oruva pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 71. உறவே போற்றி | <span class="translit-l10b">71. Uṟavē pōṟṟi</span> |
 | 72. உள்ளாவி வாங்கி யொளித்தாய் போற்றி | <span class="translit-l10b">72. Uḷḷāvi vāṅki yoḷittāy pōṟṟi</span> |
 | 73. ஊனத்தை நீக்கு முடலே போற்றி | <span class="translit-l10b">73. Ūnattai nīkku muṭalē pōṟṟi</span> |
@@ -145,13 +97,6 @@ title: "Pottri"
 | 78. ஊழியே ழான ஒருவா போற்றி | <span class="translit-l10b">78. Ūḻiyē ḻāṉa oruvā pōṟṟi</span> |
 | 79. எண்ணா இலங்கைக்கோன் றன்னைப் போற்றி | <span class="translit-l10b">79. Eṇṇā ilaṅkaikkōṉ ṟaṉṉaip pōṟṟi</span> |
 | 80. எண்ணு மெழுத்துஞ்சொல் லானாய் போற்றி | <span class="translit-l10b">80. Eṇṇu meḻuttuñcol lāṉāy pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 81. எந்தமை உய்யக் கொள்வாய் போற்றி | <span class="translit-l10b">81. Entamai uyyak koḷvāy pōṟṟi</span> |
 | 82. எந்தை அடிபோற்றி | <span class="translit-l10b">82. Entai aṭipōṟṟi</span> |
 | 83. என் நாட்டவர்க்கும் இறைவா போற்றி | <span class="translit-l10b">83. Eṉ nāṭṭavarkkum iṟaivā pōṟṟi</span> |
@@ -162,13 +107,6 @@ title: "Pottri"
 | 88. ஏனக் குருளைக்கு அருளினை போற்றி | <span class="translit-l10b">88. Ēṉak kuruḷaikku aruḷiṉai pōṟṟi</span> |
 | 89. ஏனோர்க்கு எளிய இறைவா போற்றி | <span class="translit-l10b">89. Ēṉōrkku eḷiya iṟaivā pōṟṟi</span> |
 | 90. ஐயா போற்றி | <span class="translit-l10b">90. Aiyā pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 91. ஒள்ளெரி வீசும் பிரானே போற்றி | <span class="translit-l10b">91. Oḷḷeri vīcum pirāṉē pōṟṟi</span> |
 | 92. ஒழவற நிறைந்த ஒருவ போற்றி | <span class="translit-l10b">92. Oḻavaṟa niṟainta oruva pōṟṟi</span> |
 | 93. ஓங்கி அழலாய் நிமிர்ந்தாய் போற்றி | <span class="translit-l10b">93. Ōṅki aḻalāy nimirntāy pōṟṟi</span> |
@@ -179,13 +117,6 @@ title: "Pottri"
 | 98. கடலி லொளியாய முத்தே போற்றி | <span class="translit-l10b">98. Kaṭali loḷiyāya muttē pōṟṟi</span> |
 | 99. கடிய உருமொடு மின்னே போற்றி | <span class="translit-l10b">99. Kaṭiya urumoṭu miṉṉē pōṟṟi</span> |
 | 100. கடையேன் அடிமை கண்டாய் போற்றி | <span class="translit-l10b">100. Kaṭaiyēṉ aṭimai kaṇṭāy pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 101. கண் ஆர் அமுதக் கடலே போற்றி | <span class="translit-l10b">101. Kaṇ ār amutak kaṭalē pōṟṟi</span> |
 | 102. கண்டங் கறுக்கவும் வல்லாய் போற்றி | <span class="translit-l10b">102. Kaṇṭaṅ kaṟukkavum vallāy pōṟṟi</span> |
 | 103. கண்ணா யுலகுக்கு நின்றாய் போற்றி | <span class="translit-l10b">103. Kaṇṇā yulakukku niṉṟāy pōṟṟi</span> |
@@ -196,13 +127,6 @@ title: "Pottri"
 | 108. கனியே போற்றி | <span class="translit-l10b">108. Kaṉiyē pōṟṟi</span> |
 | 109. கமையாகி நின்ற கனலே போற்றி | <span class="translit-l10b">109. Kamaiyāki niṉṟa kaṉalē pōṟṟi</span> |
 | 110. கயிலை மலையானே போற்றி போற்றி | <span class="translit-l10b">110. Kayilai malaiyāṉē pōṟṟi pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 111. கருகிப் பொழிந்தோடு நீரே போற்றி | <span class="translit-l10b">111. Karukip poḻintōṭu nīrē pōṟṟi</span> |
 | 112. கருமுகி லாகிய கண்ணே போற்றி | <span class="translit-l10b">112. Karumuki lākiya kaṇṇē pōṟṟi</span> |
 | 113. கரும் குருவிக்கு அன்று அருளினை போற்றி | <span class="translit-l10b">113. Karum kuruvikku aṉṟu aruḷiṉai pōṟṟi</span> |
@@ -213,13 +137,6 @@ title: "Pottri"
 | 118. கல்லுயிராய் நின்ற கனலே போற்றி | <span class="translit-l10b">118. Kalluyirāy niṉṟa kaṉalē pōṟṟi</span> |
 | 119. களம் கொளக் கருத அருளாய் போற்றி | <span class="translit-l10b">119. Kaḷam koḷak karuta aruḷāy pōṟṟi</span> |
 | 120. கழு நீர் மாலைக் கடவுள் போற்றி | <span class="translit-l10b">120. Kaḻu nīr mālaik kaṭavuḷ pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 121. கானத்தீ யாட லுகந்தாய் போற்றி | <span class="translit-l10b">121. Kānattī yāṭa lukantāy pōṟṟi</span> |
 | 122. காராகி நின்ற முகிலே போற்றி | <span class="translit-l10b">122. Kārāki niṉṟa mukilē pōṟṟi</span> |
 | 123. காறேறு கண்ட மிடற்றாய் போற்றி | <span class="translit-l10b">123. Kāṟēṟu kaṇṭa miṭaṟṟāy pōṟṟi</span> |
@@ -230,13 +147,6 @@ title: "Pottri"
 | 128. காவாய் கனகத் திரளே போற்றி | <span class="translit-l10b">128. Kāvāy kaṉakat tiraḷē pōṟṟi</span> |
 | 129. குணமே போற்றி | <span class="translit-l10b">129. Kuṇamē pōṟṟi</span> |
 | 130. குறியே போற்றி | <span class="translit-l10b">130. Kuṟiyē pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 131. குற்றாலத்து எம் கூத்தா போற்றி | <span class="translit-l10b">131. Kuṟṟālattu em kūttā pōṟṟi</span> |
 | 132. குழைத்த சொல்மாலை கொண்டருள் போற்றி | <span class="translit-l10b">132. Kuḻaitta colmālai koṇṭaruḷ pōṟṟi</span> |
 | 133. குவைப்பதி மலிந்த கோவே போற்றி | <span class="translit-l10b">133. Kuvaippati malinta kōvē pōṟṟi</span> |
@@ -247,13 +157,6 @@ title: "Pottri"
 | 138. கையானை மெய்த்தோ லுரித்தாய் போற்றி | <span class="translit-l10b">138. Kaiyāṉai meyttō lurittāy pōṟṟi</span> |
 | 139. கொடிதாகக் காய்ந்த குழகா போற்றி | <span class="translit-l10b">139. Koṭitākak kāynta kuḻakā pōṟṟi</span> |
 | 140. கொடிய வன்கூற்ற முதைத்தாய் போற்றி | <span class="translit-l10b">140. Koṭiya vaṉkūṟṟa mutaittāy pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 141. கொள்ளுங் கிழமையே ழானாய் போற்றி | <span class="translit-l10b">141. Koḷḷuṅ kiḻamaiyē ḻāṉāy pōṟṟi</span> |
 | 142. கோகழி மேவிய கோவே போற்றி | <span class="translit-l10b">142. Kōkaḻi mēviya kōvē pōṟṟi</span> |
 | 143. கோயிலா என்சிந்தை கொண்டாய் போற்றி | <span class="translit-l10b">143. Kōyilā eṉcintai koṇṭāy pōṟṟi</span> |
@@ -264,13 +167,6 @@ title: "Pottri"
 | 148. சிராப்பள்ளி மேவிய சிவனே போற்றி | <span class="translit-l10b">148. Cirāppaḷḷi mēviya civaṉē pōṟṟi</span> |
 | 149. சிறவே போற்றி | <span class="translit-l10b">149. Ciṟavē pōṟṟi</span> |
 | 150. சிலையெடுக்க வாயலற வைத்தாய் போற்றி | <span class="translit-l10b">150. Cilaieṭukka vāyalaṟa vaittāy pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 151. சில்லுருவாய்ச் சென்று திரண்டாய் போற்றி | <span class="translit-l10b">151. Cilluruvāyc ceṉṟu tiraṇṭāy pōṟṟi</span> |
 | 152. சிவன் சேவடி போற்றி | <span class="translit-l10b">152. Civaṉ cēvaṭi pōṟṟi</span> |
 | 153. சிவமே போற்றி | <span class="translit-l10b">153. Civamē pōṟṟi</span> |
@@ -281,13 +177,6 @@ title: "Pottri"
 | 158. சுவைத்தலை மேவிய கண்ணே போற்றி | <span class="translit-l10b">158. Cuvaittalai mēviya kaṇṇē pōṟṟi</span> |
 | 159. சென்னியில் வைத்த சேவக போற்றி | <span class="translit-l10b">159. Ceṉṉiyil vaitta cēvaka pōṟṟi</span> |
 | 160. சென்றேறி யெங்கும் பரந்தாய் போற்றி | <span class="translit-l10b">160. Ceṉṟēṟi yeṅkum parantāy pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 161. செய்ய மலர்மேலான் கண்ணன் போற்றி | <span class="translit-l10b">161. Ceyya malarmēlāṉ kaṇṇaṉ pōṟṟi</span> |
 | 162. செழு மலர்ச் சிவபுரத்து அரசே போற்றி | <span class="translit-l10b">162. Ceḻu malarc civapurattu aracē pōṟṟi</span> |
 | 163. சேவார் வெல்கொடிச் சிவனே போற்றி | <span class="translit-l10b">163. Cēvār velkoṭic civaṉē pōṟṟi</span> |
@@ -298,13 +187,6 @@ title: "Pottri"
 | 168. திருக்கழுக் குன்றில் செல்வா போற்றி | <span class="translit-l10b">168. Tirukkaḻuk kuṉṟil celvā pōṟṟi</span> |
 | 169. திருவாகி நின்ற திறமே போற்றி | <span class="translit-l10b">169. Tiruvāki niṉṟa tiṟamē pōṟṟi</span> |
 | 170. தீயிடை மூன்றாய்த் திகழ்ந்தாய் போற்றி | <span class="translit-l10b">170. Tīyiṭai mūṉṟāyt tikaḻntāy pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 171. துணைவா போற்றி | <span class="translit-l10b">171. Tuṇaivā pōṟṟi</span> |
 | 172. துரியமும் இறந்த சுடரே போற்றி | <span class="translit-l10b">172. Turiyamum iṟanta cuṭarē pōṟṟi</span> |
 | 173. தென் தில்லை மன்றினுள் ஆடி போற்றி | <span class="translit-l10b">173. Teṉ tillai maṉṟiṉuḷ āṭi pōṟṟi</span> |
@@ -315,13 +197,6 @@ title: "Pottri"
 | 178. தேசம் பரவப் படுவாய் போற்றி | <span class="translit-l10b">178. Tēcam paravap paṭuvāy pōṟṟi</span> |
 | 179. தேடி யுணராமை நின்றாய் போற்றி | <span class="translit-l10b">179. Tēṭi yuṇarāmai niṉṟāy pōṟṟi</span> |
 | 180. தேனத்தை வார்த்த தெளிவே போற்றி | <span class="translit-l10b">180. Tēnattai vārtta teḷivē pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 181. தேளா முத்தச் சுடரே போற்றி | <span class="translit-l10b">181. Tēḷā muttac cuṭarē pōṟṟi</span> |
 | 182. தேவ ரறியாத தேவே போற்றி | <span class="translit-l10b">182. Tēva raṟiyāta tēvē pōṟṟi</span> |
 | 183. தேவர்க்குந் தேவனாய் நின்றாய் போற்றி | <span class="translit-l10b">183. Tēvarkkun tēvaṉāy niṉṟāy pōṟṟi</span> |
@@ -332,13 +207,6 @@ title: "Pottri"
 | 188. தொழுவார் மையல் துணிப்பாய் போற்றி | <span class="translit-l10b">188. Toḻuvār maiyal tuṇippāy pōṟṟi</span> |
 | 189. தோன்றியென் னுள்ளத் திருந்தாய் போற்றி | <span class="translit-l10b">189. Tōṉṟiyeṉ ṉuḷḷat tiruntāy pōṟṟi</span> |
 | 190. தோழா போற்றி | <span class="translit-l10b">190. Tōḻā pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 191. நச்சு அரவு ஆட்டிய நம்பன் போற்றி | <span class="translit-l10b">191. Naccu aravu āṭṭiya nampaṉ pōṟṟi</span> |
 | 192. நஞ்சே அமுதா நயந்தாய் போற்றி | <span class="translit-l10b">192. Nañcē amutā nayantāy pōṟṟi</span> |
 | 193. நதி நேர் நெஞ்சடை நம்பா போற்றி | <span class="translit-l10b">193. Nati nēr neñcaṭai nampā pōṟṟi</span> |
@@ -349,13 +217,6 @@ title: "Pottri"
 | 198. நிறையுடைய நெஞ்சின் இடையாய் போற்றி | <span class="translit-l10b">198. Niṟaiyuṭaiya neñciṉ iṭaiyāy pōṟṟi</span> |
 | 199. நீங்காதென் னுள்ளத் திருந்தாய் போற்றி | <span class="translit-l10b">199. Nīṅkāteṉ ṉuḷḷat tiruntāy pōṟṟi</span> |
 | 200. நீராவி யான நிழலே போற்றி | <span class="translit-l10b">200. Nīrāvi yāṉa niḻalē pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 201. நீரிடை நான்காய் நிகழ்ந்தாய் போற்றி | <span class="translit-l10b">201. Nīriṭai nāṉkāy nikaḻntāy pōṟṟi</span> |
 | 202. நீறேறு மேனி யுடையாய் போற்றி | <span class="translit-l10b">202. Nīṟēṟu mēṉi yuṭaiyāy pōṟṟi</span> |
 | 203. நீற்றொடு தோற்ற வல்லோன் போற்றி நாற்றிசை | <span class="translit-l10b">203. Nīṟṟoṭu tōṟṟa vallōṉ pōṟṟi nāṟṟicai</span> |
@@ -366,13 +227,6 @@ title: "Pottri"
 | 208. நேயத்தே நின்ற நிமலன் அடி போற்றி | <span class="translit-l10b">208. Nēyattē niṉṟa nimalaṉ aṭi pōṟṟi</span> |
 | 209. நேர்வா ரொருவரையு மில்லாய் போற்றி | <span class="translit-l10b">209. Nērvā roruvaraiyu millāy pōṟṟi</span> |
 | 210. பஞ்சு ஏர் அடியாள் பங்கா போற்றி | <span class="translit-l10b">210. Pañcu ēr aṭiyāḷ paṅkā pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 211. படருஞ் சடைமேல் மதியாய் போற்றி | <span class="translit-l10b">211. Paṭaruñ caṭaimēl matiyāy pōṟṟi</span> |
 | 212. படி உறப் பயின்ற பாவக போற்றி | <span class="translit-l10b">212. Paṭi uṟap payiṉṟa pāvaka pōṟṟi</span> |
 | 213. பண்டேயென் சிந்தை புகுந்தாய் போற்றி | <span class="translit-l10b">213. Paṇṭēyeṉ cintai pukuntāy pōṟṟi</span> |
@@ -383,13 +237,6 @@ title: "Pottri"
 | 218. பரகதி பாண்டியற்கு அருளினை போற்றி | <span class="translit-l10b">218. Parakati pāṇṭiyaṟku aruḷiṉai pōṟṟi</span> |
 | 219. பரம் பரம் சோதிப் பரனே போற்றி | <span class="translit-l10b">219. Param param cōtip paraṉē pōṟṟi</span> |
 | 220. பராய்த் துறை மேவிய பரனே போற்றி | <span class="translit-l10b">220. Parāyt tuṟai mēviya paraṉē pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 221. பற்றி உலகை விடாதாய் போற்றி | <span class="translit-l10b">221. Paṟṟi ulakai viṭātāy pōṟṟi</span> |
 | 222. பல்கணக் கூத்தப் பிரானே போற்றி | <span class="translit-l10b">222. Palkaṇak kūttap pirāṉē pōṟṟi</span> |
 | 223. பல்லுயிராய்ப் பார்தோறும் நின்றாய் போற்றி | <span class="translit-l10b">223. Palluyirāyp pārtōṟum niṉṟāy pōṟṟi</span> |
@@ -400,13 +247,6 @@ title: "Pottri"
 | 228. பார்இடை ஐந்தாய்ப் பரந்தாய் போற்றி | <span class="translit-l10b">228. Pāriṭai aintāyp parantāy pōṟṟi</span> |
 | 229. பாவிப்பார் பாவ மறுப்பாய் போற்றி | <span class="translit-l10b">229. Pāvippār pāva maṟuppāy pōṟṟi</span> |
 | 230. பிச்சாடல் பேயோ டுகந்தாய் போற்றி | <span class="translit-l10b">230. Piccāṭal pēyō ṭukantāy pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 231. பிச்சு எமை ஏற்றிய பெரியோன் போற்றி | <span class="translit-l10b">231. Piccu emai ēṟṟiya periyōṉ pōṟṟi</span> |
 | 232. பிரானே போற்றி | <span class="translit-l10b">232. Pirāṉē pōṟṟi</span> |
 | 233. பிறவி யறுக்கும் பிரானே போற்றி | <span class="translit-l10b">233. Piṟavi yaṟukkum pirāṉē pōṟṟi</span> |
@@ -417,13 +257,6 @@ title: "Pottri"
 | 238. பெயராதென் சிந்தை புகுந்தாய் போற்றி | <span class="translit-l10b">238. Peyarāteṉ cintai pukuntāy pōṟṟi</span> |
 | 239. பெரியாய் போற்றி | <span class="translit-l10b">239. Periyāy pōṟṟi</span> |
 | 240. பெருகி யலைக்கின்ற ஆறே போற்றி | <span class="translit-l10b">240. Peruki yalaikkiṉṟa āṟē pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 241. பேராகி யெங்கும் பரந்தாய் போற்றி | <span class="translit-l10b">241. Pērāki yeṅkum parantāy pōṟṟi</span> |
 | 242. பேராநோய் பேர விடுப்பாய் போற்றி | <span class="translit-l10b">242. Pērānōy pēra viṭuppāy pōṟṟi</span> |
 | 243. பேர் ஆயிரம் உடைப் பெம்மான் போற்றி | <span class="translit-l10b">243. Pēr āyiram uṭaip pemmāṉ pōṟṟi</span> |
@@ -434,13 +267,6 @@ title: "Pottri"
 | 248. பொருளாக என்னையாட் கொண்டாய் போற்றி | <span class="translit-l10b">248. Poruḷāka eṉṉaiyāṭ koṇṭāy pōṟṟi</span> |
 | 249. பொறையுடைய பூமிநீ ரானாய் போற்றி | <span class="translit-l10b">249. Poṟaiyuṭaiya pūminī rāṉāy pōṟṟi</span> |
 | 250. போகாதென் சிந்தை புகுந்தாய் போற்றி | <span class="translit-l10b">250. Pōkāteṉ cintai pukuntāy pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 251. போகாதென் னுள்ளத் திருந்தாய் போற்றி | <span class="translit-l10b">251. Pōkāteṉ ṉuḷḷat tiruntāy pōṟṟi</span> |
 | 252. போற்றி செய் கதிர்முடித் திருநெடுமால் அன்று தாயே ஆகி வளர்த்தனை போற்றி | <span class="translit-l10b">252. Pōṟṟi cey katirmuṭit tiruneṭumāl aṉṟu tāyē āki vaḷarttaṉai pōṟṟi</span> |
 | 253. மஞ்சா போற்றி | <span class="translit-l10b">253. Mañcā pōṟṟi</span> |
@@ -451,13 +277,6 @@ title: "Pottri"
 | 258. மருவார் புரமூன்று மெய்தாய் போற்றி | <span class="translit-l10b">258. Maruvār puramūṉṟu meytāy pōṟṟi</span> |
 | 259. மருவிய கருணை மலையே போற்றி | <span class="translit-l10b">259. Maruviya karuṇai malaiyē pōṟṟi</span> |
 | 260. மருவியென் சிந்தை புகுந்தாய் போற்றி | <span class="translit-l10b">260. Maruviyeṉ cintai pukuntāy pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 261. மறையுடைய வேதம் விரித்தாய் போற்றி | <span class="translit-l10b">261. Maṟaiyuṭaiya vētam virittāy pōṟṟi</span> |
 | 262. மறையோர் கோல நெறியே போற்றி | <span class="translit-l10b">262. Maṟaiyōr kōla neṟiyē pōṟṟi</span> |
 | 263. மற்று ஓர் பற்று இங்கு அறியோன் போற்றி | <span class="translit-l10b">263. Maṟṟu ōr paṟṟu iṅku aṟiyōṉ pōṟṟi</span> |
@@ -468,13 +287,6 @@ title: "Pottri"
 | 268. மாலுக்கும் ஓராழி ஈந்தாய் போற்றி | <span class="translit-l10b">268. Mālukkum ōrāḻi īntāy pōṟṟi</span> |
 | 269. மாலை யெழுந்த மதியே போற்றி | <span class="translit-l10b">269. Mālai yeḻunta matiyē pōṟṟi</span> |
 | 270. மிக்கார்க ளேத்துங் குணத்தாய் போற்றி | <span class="translit-l10b">270. Mikkārka ḷēttuṅ kuṇattāy pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 271. மிக்கார்க ளேத்தும் விளக்கே போற்றி | <span class="translit-l10b">271. Mikkārka ḷēttum viḷakkē pōṟṟi</span> |
 | 272. மின் ஆர் உருவ விகிர்தா போற்றி | <span class="translit-l10b">272. Miṉ ār uruva vikirtā pōṟṟi</span> |
 | 273. மீளாமே ஆளென்னைக் கொண்டாய் போற்றி | <span class="translit-l10b">273. Mīḷāmē āḷeṉṉaik koṇṭāy pōṟṟi</span> |
@@ -485,13 +297,6 @@ title: "Pottri"
 | 278. முறையோ தரியேன் முதல்வா போற்றி | <span class="translit-l10b">278. Muṟaiyō tariyēṉ mutalvā pōṟṟi</span> |
 | 279. முழுவதும் இறந்த முதல்வா போற்றி | <span class="translit-l10b">279. Muḻuvatum iṟanta mutalvā pōṟṟi</span> |
 | 280. மூவா நான்மறை முதல்வா போற்றி | <span class="translit-l10b">280. Mūvā nāṉmaṟai mutalvā pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 281. மூவாத மேனிமுக் கண்ணா போற்றி | <span class="translit-l10b">281. Mūvāta mēṉimuk kaṇṇā pōṟṟi</span> |
 | 282. மூவாய் பிறவாய் இறவாய் போற்றி | <span class="translit-l10b">282. Mūvāy piṟavāy iṟavāy pōṟṟi</span> |
 | 283. மெய்சேரப் பால்வெண்ணீ றாடி போற்றி | <span class="translit-l10b">283. Meycērap pālveṇṇī ṟāṭi pōṟṟi</span> |
@@ -502,13 +307,6 @@ title: "Pottri"
 | 288. மேலை வினைக ளறுப்பாய் போற்றி | <span class="translit-l10b">288. Mēlai viṉaika ḷaṟuppāy pōṟṟi</span> |
 | 289. மேல்வைத்த வானோர் பெருமான் போற்றி | <span class="translit-l10b">289. Mēlvaitta vāṉōr perumāṉ pōṟṟi</span> |
 | 290. மைசேர்ந்த கண்ட முடையாய் போற்றி | <span class="translit-l10b">290. Maicērnta kaṇṭa muṭaiyāy pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 291. வந்தென்றன் சிந்தை புகுந்தாய் போற்றி | <span class="translit-l10b">291. Vanteṉṟaṉ cintai pukuntāy pōṟṟi</span> |
 | 292. வளியிடை இரண்டாய் மகிழ்ந்தாய் போற்றி | <span class="translit-l10b">292. Vaḷiyiṭai iraṇṭāy makiḻntāy pōṟṟi</span> |
 | 293. வானத்தார் போற்றும் மருந்தே போற்றி | <span class="translit-l10b">293. Vānattār pōṟṟum maruntē pōṟṟi</span> |
@@ -519,13 +317,6 @@ title: "Pottri"
 | 298. விண்ணும் நிலனுந்தீ யானாய் போற்றி | <span class="translit-l10b">298. Viṇṇum nilaṉuntī yāṉāy pōṟṟi</span> |
 | 299. விமலா போற்றி | <span class="translit-l10b">299. Vimalā pōṟṟi</span> |
 | 300. விரிகடல் உலகின் விளைவே போற்றி | <span class="translit-l10b">300. Virikaṭal ulakiṉ viḷaivē pōṟṟi</span> |
-
-</div>
-
-<div class="pottri-print-group" markdown="1">
-
-| Tamil | Transliteration |
-|-------|----------------|
 | 301. விரை சேர் சரண விகிர்தா போற்றி | <span class="translit-l10b">301. Virai cēr caraṇa vikirtā pōṟṟi</span> |
 | 302. வெளியிடை ஒன்றாய் விளைந்தாய் போற்றி | <span class="translit-l10b">302. Veḷiyiṭai oṉṟāy viḷaintāy pōṟṟi</span> |
 | 303. வேதி போற்றி | <span class="translit-l10b">303. Vēti pōṟṟi</span> |
@@ -533,6 +324,7 @@ title: "Pottri"
 | 305. வைச்சாடல் நன்று மகிழ்ந்தாய் போற்றி | <span class="translit-l10b">305. Vaiccāṭal naṉṟu makiḻntāy pōṟṟi</span> |
 
 </div>
+
 
 ## Conclusion:
 
