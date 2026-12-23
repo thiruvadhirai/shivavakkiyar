@@ -210,13 +210,12 @@ main {
     page-break-inside: avoid;
 }
 
-/* cayman-theme.css's ".main-content table th/td" rule has higher specificity
-   than custom.css's plain "table th/td" rule and its border color (#e9ebec)
-   is nearly invisible, so ordinary rows here looked borderless. Override it
-   with matching specificity, scoped to this page only. */
+/* Override both cayman-theme.css's and custom.css's own default cell
+   border so ordinary rows here have no grid lines at all — only the
+   group-boundary rule below (which is more specific) draws a line. */
 .pottri-table table th,
 .pottri-table table td {
-    border: 1px solid #999;
+    border: none;
 }
 
 .pottri-table table tbody tr:nth-of-type(10n+1):not(:first-of-type) {
