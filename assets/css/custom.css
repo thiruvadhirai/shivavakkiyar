@@ -202,9 +202,14 @@ main {
 
 /* pottri.md: single continuous table (same markdown table + span method as
    sivavakkiyar.md/sivapuranam.md, one header, no per-group duplication).
-   Never split a row across a print page, and start a fresh printed page at
-   the start of every group of 10 rows, with a visual gap only at those
-   group boundaries (not between every ordinary row). */
+   Never split a single row's content across a print page. No forced page
+   break between groups — a plain markdown table only gets one <tbody> for
+   the whole table, so there's no way to tell the print engine "keep this
+   particular group of 10 rows together, but only break before it if it
+   wouldn't otherwise fit" — that needs a per-group <tbody>, which this
+   single-table format can't produce. So pagination is left entirely to the
+   browser's natural flow; only the visual group-boundary line below marks
+   every 10th row, it does not force a page break. */
 .pottri-table table tr {
     break-inside: avoid;
     page-break-inside: avoid;
@@ -216,11 +221,6 @@ main {
 .pottri-table table th,
 .pottri-table table td {
     border: none;
-}
-
-.pottri-table table tbody tr:nth-of-type(10n+1):not(:first-of-type) {
-    break-before: page;
-    page-break-before: always;
 }
 
 .pottri-table table tbody tr:nth-of-type(10n+1):not(:first-of-type) td,
