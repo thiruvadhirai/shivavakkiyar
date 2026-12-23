@@ -229,17 +229,3 @@ main {
     border-top: 2px solid #999;
 }
 
-/* Suppress the browser's print header/footer (date, title, URL, page
-   number) for just this page's table: @page margin is where the browser
-   draws that text, so a named page with zero margin removes the room for
-   it without affecting print margins on any other page. */
-@page pottri-print-page {
-    margin: 0;
-}
-
-@media print {
-    .pottri-table {
-        page: pottri-print-page;
-        padding: 1.6cm;
-    }
-}
