@@ -199,3 +199,9 @@ main {
 .page-content {
     padding: 20px;
 }
+
+/* Keep each printed pottri group (10 rows) together on one page */
+.pottri-print-group {
+    break-inside: avoid;
+    page-break-inside: avoid;
+}

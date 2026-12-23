@@ -9,7 +9,6 @@ custom_heading: "சிவவாக்கியம் - Sivavakkiyam"
 சித்தர் பாடல்கள் — ஆசிரியர்: சிவவாக்கியர்  
 *Sittar Pāṭalkaḷ — author: Sivavākkiyar*
 
-> ⚠️ The transliteration column is machine-generated (ISO-15919) from the Tamil text and awaits proofreading.
 
 | Tamil | Transliteration |
 |-------|----------------|
