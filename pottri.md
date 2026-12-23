@@ -4,11 +4,16 @@ custom_heading: "சிவனே போற்றி"
 title: "Sivanae Pottri"
 ---
 
-தென்னாடுடைய சிவனே போற்றி  
-என்நாட்டவர்க்கும் இறைவா போற்றி 
-காவாய் கனகத் திரளே போற்றி 
-கயிலைமலையானே போற்றி போற்றி!!!
+<div class="pottri-table" markdown="1">
 
+| Tamil | Transliteration |
+|-------|----------------|
+| தென்னாடுடைய சிவனே போற்றி | <span class="translit-l10b">Teṉṉāṭuṭaiya civaṉē pōṟṟi</span> |
+| என்நாட்டவர்க்கும் இறைவா போற்றி | <span class="translit-l10b">Eṉnāṭṭavarkkum iṟaivā pōṟṟi</span> |
+| காவாய் கனகத் திரளே போற்றி | <span class="translit-l10b">Kāvāy kaṉakat tiraḷē pōṟṟi</span> |
+| கயிலைமலையானே போற்றி போற்றி!!! | <span class="translit-l10b">Kayilaimalaiyāṉē pōṟṟi pōṟṟi!!!</span> |
+
+</div>
 
 # சிவனே போற்றி
 
@@ -328,10 +333,16 @@ title: "Sivanae Pottri"
 
 ## Conclusion:
 
-போற்றி போற்றி புயங்கப் பெருமான்
-போற்றி போற்றி புராண காரண
-போற்றி போற்றி சய சய போற்றி
-தென்னாடுடைய சிவனே போற்றி  
-எந்நாட்டவர்க்கும் இறைவா போற்றி
-காவாய் கனகத் திரளே போற்றி
-கயிலைமலையானே போற்றி போற்றி !!!
+<div class="pottri-table" markdown="1">
+
+| Tamil | Transliteration |
+|-------|----------------|
+| போற்றி போற்றி புயங்கப் பெருமான் | <span class="translit-l10b">Pōṟṟi pōṟṟi puyaṅkap perumāṉ</span> |
+| போற்றி போற்றி புராண காரண | <span class="translit-l10b">Pōṟṟi pōṟṟi purāṇa kāraṇa</span> |
+| போற்றி போற்றி சய சய போற்றி | <span class="translit-l10b">Pōṟṟi pōṟṟi caya caya pōṟṟi</span> |
+| தென்னாடுடைய சிவனே போற்றி | <span class="translit-l10b">Teṉṉāṭuṭaiya civaṉē pōṟṟi</span> |
+| எந்நாட்டவர்க்கும் இறைவா போற்றி | <span class="translit-l10b">Ennāṭṭavarkkum iṟaivā pōṟṟi</span> |
+| காவாய் கனகத் திரளே போற்றி | <span class="translit-l10b">Kāvāy kaṉakat tiraḷē pōṟṟi</span> |
+| கயிலைமலையானே போற்றி போற்றி !!! | <span class="translit-l10b">Kayilaimalaiyāṉē pōṟṟi pōṟṟi !!!</span> |
+
+</div>
